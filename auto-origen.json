@@ -1,10 +1,10 @@
 {
  "origen": "EasyList Spanish",
  "url": "https://easylist-downloads.adblockplus.org/easylistspanish.txt",
- "version_origen": "202612141611",
+ "version_origen": "202612291912",
  "reglas": 1629,
- "bloquear": 23,
- "terceros": 16,
+ "bloquear": 22,
+ "terceros": 17,
  "rutas_y_recursos": 514,
  "ocultar_webs": 1022,
  "excepciones": 54
